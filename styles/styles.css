@@ -1,0 +1,416 @@
+:root {
+  font-family: "Helvetica", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Space Grotesk", monospace;
+  --font-accent: "Space Mono", monospace;
+
+  --color-lima-50: #f4faeb;
+  --color-lima-100: #e6f4d3;
+  --color-lima-200: #ceeaac;
+  --color-lima-300: #aeda7c;
+  --color-lima-400: #89c547;
+  --color-lima-500: #72ae34;
+  --color-lima-600: #578a26;
+  --color-lima-700: #436a21;
+  --color-lima-800: #38551f;
+  --color-lima-900: #31491e;
+  --color-lima-950: #17270c;
+
+  --colour-main-white: #ffffff;
+  --colour-main-black: #101010;
+  --colour-main-grey: #414142;
+  --colour-main-accent: var(--color-lima-400);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+li {
+  list-style: none;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition:
+    color 0.3s ease,
+    opacity 0.3s ease;
+}
+
+a:hover {
+  color: var(--colour-main-accent);
+}
+
+.dot-green {
+  color: var(--colour-main-accent);
+}
+
+.up-button,
+.down-button,
+.hero-action-button,
+header nav button {
+  color: var(--colour-main-white);
+  background: transparent;
+  border: none;
+}
+
+/*
+Header
+*/
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 1em 3em;
+  text-transform: uppercase;
+  color: var(--colour-main-white);
+  font-size: 1em;
+  font-weight: 700;
+}
+
+header a {
+  width: 50%;
+}
+
+header img {
+  object-fit: cover;
+  height: 6em;
+}
+
+header nav {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+  font-size: 0.85em;
+  padding-left: 2em;
+}
+
+header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+header nav button {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.5em 1em;
+  border-radius: 10em;
+  background-color: var(--colour-main-grey);
+  font-size: 1.15em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.circle_empty {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid var(--colour-main-white);
+  background-color: transparent;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+button:hover .circle_empty {
+  background-color: var(--colour-main-accent);
+  border-color: var(--colour-main-accent);
+}
+
+/*
+Main
+*/
+/* Section HERO */
+
+#hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.hero-project-display {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-project-display img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(80%);
+}
+
+.hero-content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1em 3em;
+  color: var(--colour-main-white);
+}
+
+.hero-project-metadata {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5em;
+  font-size: 0.75em;
+  text-align: right;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.hero-project-label {
+  font-family: var(--font-body);
+  font-size: 1em;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding-right: 3em;
+}
+
+.hero-project-metadata > div {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.up-button,
+.down-button,
+.hero-action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-action-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  font-size: inherit;
+  text-transform: uppercase;
+  padding-bottom: 0.2em;
+  color: var(--colour-main-white);
+}
+
+.hero-action-button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: currentColor;
+}
+
+.hero-action-button span:first-child {
+  text-align: center;
+}
+
+.hero-action-button .circle_empty {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  background: transparent;
+}
+
+.hero-information {
+  width: 50%;
+  padding-bottom: 1em;
+}
+
+/* Section TABIM */
+#tabim {
+  height: 400vh;
+}
+
+.tabim-inner {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  gap: 2em;
+  padding: 2em 5em;
+  color: var(--colour-main-grey);
+}
+
+.tabim-inner-title {
+  font-weight: bold;
+  font-size: 5em;
+  text-transform: uppercase;
+  height: 20%;
+}
+
+.tabim-inner-content {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 80%;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 4em;
+}
+
+.tabim-inner-text {
+  width: 40%;
+  text-align: right;
+  font-size: 1.75em;
+  font-weight: 600;
+}
+/* 1. Give the wrapper a strict width limit so it doesn't push the text */
+.tabim-inner-media {
+  width: 50%; /* Your text takes 40%, so this takes the rest nicely */
+  display: flex;
+}
+
+/* 2. Target the ID properly and lock the image dimensions */
+#tabim-sequence {
+  width: 100%;
+
+  /* Locks the image shape. Change 4/3 to 16/9 if your images are wider rectangles */
+  aspect-ratio: 4 / 3;
+
+  /* THIS IS THE MAGIC TRICK: 
+     It forces the larger image to fill the box and smoothly crops off 
+     the leftover edges without squishing or distorting the picture! */
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Section CLIENTS */
+#clients {
+  height: 40vh; /* Reduced from 34vh to save space as you requested */
+  min-height: 20vh; /* Reduced from 34vh */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2em 0; /* Removed the 3em side padding so the logos bleed edge-to-edge! */
+  background-color: #ffffff;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+#clients h2 {
+  text-align: center;
+  color: var(--colour-main-grey);
+  font-family: var(--font-heading);
+  font-size: 3em; /* Slightly smaller to fit the 20vh height beautifully */
+  padding-bottom: 1em;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.clients-slider {
+  width: 100%; /* Changed from min(100%, 1000px) so the marquee crosses the entire screen */
+  overflow: hidden;
+  display: flex;
+  /* DELETED justify-content: center; -> This is what was cutting off your images! */
+}
+
+.clients-slider {
+  width: min(100%, 1000px);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clients-track {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  width: max-content;
+  animation: scrollClients 25s linear infinite;
+}
+
+.clients-slider:hover .clients-track {
+  animation-play-state: paused;
+}
+
+.client-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 150px;
+  background: #ffffff;
+  padding: 0.5rem 0;
+}
+
+.client-logo img {
+  max-height: 3.5rem;
+  width: auto;
+  filter: grayscale(100%) opacity(0.75);
+  background: #ffffff;
+  transition:
+    filter 0.3s ease,
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.client-logo img:hover {
+  filter: grayscale(0%) opacity(1);
+  transform: scale(1.05);
+}
+
+@keyframes scrollClients {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

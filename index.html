@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles/styles.css" />
+    <title>TABIM</title>
+
+    <script defer src="script.js"></script>
+    <link rel="preload" as="image" href="imgs/secuencia-tabim-1.jpg" />
+    <link rel="preload" as="image" href="imgs/secuencia-tabim-2.jpg" />
+    <link rel="preload" as="image" href="imgs/secuencia-tabim-3.jpg" />
+    <link rel="preload" as="image" href="imgs/secuencia-tabim-4.jpg" />
+    <link rel="preload" as="image" href="imgs/secuencia-tabim-5.jpg" />
+    <link rel="preload" as="image" href="imgs/secuencia-tabim-6.jpg" />
+    <link rel="preload" as="image" href="imgs/secuencia-tabim-7.jpg" />
+    <link rel="preload" as="image" href="imgs/secuencia-tabim-8.jpg" />
+  </head>
+
+  <body>
+    <header id="header">
+      <a href="index.html#header" aria-label="Inicio">
+        <img src="imgs/logo-tabim-actualizado.png" alt="LOGO-TABIM" />
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html#">Inicio,</a></li>
+          <li><a href="index.html#">Servicios,</a></li>
+          <li><a href="index.html#">Proyectos,</a></li>
+          <li><a href="index.html#">Sobre Nosotros</a></li>
+        </ul>
+
+        <button type="button">
+          <span>Contacto</span>
+          <span class="circle_empty" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!--Hero Section-->
+      <section id="hero" aria-label="Proyecto destacado">
+        <div class="hero-project-display">
+          <img
+            src="imgs/display-project-1.jpg"
+            alt="Primer proyecto destacado"
+          />
+
+          <div class="hero-content">
+            <div class="hero-project-metadata">
+              <p class="hero-project-label">Proyectos Destacados</p>
+
+              <div>
+                <button
+                  class="up-button"
+                  type="button"
+                  aria-label="Proyecto anterior"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="preview-icon"
+                    aria-hidden="true"
+                  >
+                    <path d="m15 18-6-6 6-6" />
+                  </svg>
+                </button>
+
+                <p>Nombre,</p>
+                <p>Año Realización,</p>
+
+                <button
+                  type="button"
+                  class="hero-action-button"
+                  aria-label="Ver proyecto"
+                >
+                  <span>Ver Proyecto</span>
+                  <span class="circle_empty" aria-hidden="true"></span>
+                </button>
+
+                <button
+                  class="down-button"
+                  type="button"
+                  aria-label="Siguiente proyecto"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="preview-icon"
+                    aria-hidden="true"
+                  >
+                    <path d="m9 18 6-6-6-6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="hero-information">
+              <h1>
+                Más de 20 años de experiencia usando la metodología BIM para
+                mejorar los procesos de diseño, proyección y construcción
+                arquitectónica<span class="dot-green">.</span>
+              </h1>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--TABIM Section-->
+      <section id="tabim" aria-label="Quien es tabim">
+        <div class="tabim-inner">
+          <h1 class="tabim-inner-title">
+            Arquitectura BIM <br />
+            Modelado y Consultoría
+          </h1>
+
+          <div class="tabim-inner-content">
+            <div class="tabim-inner-text">
+              <p>
+                TABIM es una empresa enfocada en el uso de la metodología BIM
+                para la mejora de todos los procesos asociados al diseño,
+                proyección y construcción arquitectónica. <br />
+                Trabajamos mano a mano con el cliente para llevar tus ideas a la
+                realidad.
+              </p>
+            </div>
+            <div class="tabim-inner-media">
+              <img
+                id="tabim-sequence"
+                src="imgs/secuencia-tabim-1.jpg"
+                alt="Secuencia de trabajo de TABIM"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--CLIENTS Section-->
+      <section id="clients" aria-label="Clientes">
+        <h2>CLIENTES</h2>
+
+        <div class="clients-slider">
+          <div class="clients-track">
+            <!-- Set 1 -->
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-1.jpg" alt="Cliente 1" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-2.png" alt="Cliente 2" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-3.jpg" alt="Cliente 3" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-4.png" alt="Cliente 4" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-5.png" alt="Cliente 4" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-6.jpg" alt="Cliente 4" />
+            </div>
+
+            <!-- Set 2 -->
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-1.jpg" alt="Cliente 1" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-2.png" alt="Cliente 2" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-3.jpg" alt="Cliente 3" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-4.png" alt="Cliente 4" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-5.png" alt="Cliente 4" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-6.jpg" alt="Cliente 4" />
+            </div>
+
+            <!-- Set 3 -->
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-1.jpg" alt="Cliente 1" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-2.png" alt="Cliente 2" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-3.jpg" alt="Cliente 3" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-4.png" alt="Cliente 4" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-5.png" alt="Cliente 4" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-6.jpg" alt="Cliente 4" />
+            </div>
+
+            <!-- Set 4 -->
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-1.jpg" alt="Cliente 1" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-2.png" alt="Cliente 2" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-3.jpg" alt="Cliente 3" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-4.png" alt="Cliente 4" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-5.png" alt="Cliente 4" />
+            </div>
+            <div class="client-logo">
+              <img src="imgs/logo-cliente-6.jpg" alt="Cliente 4" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
